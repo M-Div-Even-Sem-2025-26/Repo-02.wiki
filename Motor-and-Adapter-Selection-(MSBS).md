@@ -4,10 +4,11 @@
 
 | Parameter | Value |
 |------------|---------|
-| Material of Links | Acrylic Sheet |
+| Material of Moving Links | Acrylic Sheet |
 | Density of Acrylic | 1.19 g/cm³ |
-| Weight of Box | 50 g |
-| Coefficient of Friction (Wood on Wood) | 0.30 |
+| Material of Box | Foam Sheet |
+| Density of Foam Sheet | 1.00 g/cm³ |
+| Coefficient of Friction (Foam Sheet on Foam Sheet) | 0.30 |
 | Acceleration due to Gravity | 9.81 m/s² |
 | Factor of Safety | 1.5 |
 
@@ -23,20 +24,18 @@
 | Connecting Rod | 25 |
 | Crank | 10 |
 | Rocker | 15 |
-| Box to be Transported | 50 |
-| **Total Mass** | **350 g** |
+| Foam Sheet Box | 20 |
+| **Total Mass** | **320 g** |
 
 Total Mass,
 
-M = 350 g
+M = 320 g
 
-M = 0.35 kg
+M = 0.32 kg
 
 ---
 
 ### Mechanism Parameter
-
-The crank length is obtained from the finalized CAD model.
 
 Crank Length = 55 mm
 
@@ -46,7 +45,9 @@ r = 0.055 m
 
 ### Force Required
 
-Since the box slides on wooden guide rails,
+The box moves on a foam sheet support structure.
+
+Using the governing equation for horizontal motion:
 
 F = μmg
 
@@ -54,15 +55,15 @@ Where,
 
 μ = 0.30
 
-m = 0.35 kg
+m = 0.32 kg
 
 g = 9.81 m/s²
 
 Therefore,
 
-F = 0.30 × 0.35 × 9.81
+F = 0.30 × 0.32 × 9.81
 
-F = 1.03 N
+F = 0.94 N
 
 ---
 
@@ -70,9 +71,9 @@ F = 1.03 N
 
 T = F × r
 
-T = 1.03 × 0.055
+T = 0.94 × 0.055
 
-T = 0.0566 N-m
+T = 0.0517 N-m
 
 ---
 
@@ -80,9 +81,9 @@ T = 0.0566 N-m
 
 Tdesign = T × FOS
 
-Tdesign = 0.0566 × 1.5
+Tdesign = 0.0517 × 1.5
 
-Tdesign = 0.0849 N-m
+Tdesign = 0.0775 N-m
 
 ---
 
@@ -92,15 +93,15 @@ Tdesign = 0.0849 N-m
 
 Required Torque
 
-= 0.0849 / 0.0981
+= 0.0775 / 0.0981
 
-= 0.866 kg-cm
+= 0.79 kg-cm
 
 ---
 
 ### Motor Selection
 
-Required Torque = 0.866 kg-cm
+Required Torque = 0.79 kg-cm
 
 Selected Motor:
 
@@ -108,17 +109,19 @@ Selected Motor:
 
 Speed = 10 RPM
 
-Rated Torque = 2 kg-cm
+Rated Torque = 7 kg-cm
 
-Power Rating = 3–5 W
+(According to the MSBS Motor Specification Table)
 
-#### Justification for Selection
+---
 
-- Available torque is greater than required torque.
-- Provides smooth operation at low speed.
-- Suitable for continuous box transfer motion.
-- Economical and readily available.
-- Easy to interface with power supply systems.
+### Justification for Selection
+
+- Required torque is only 0.79 kg-cm.
+- Selected motor provides 7 kg-cm torque.
+- Large safety margin ensures reliable operation.
+- Low speed provides smooth box transfer.
+- Suitable for continuous operation.
 
 ---
 
@@ -148,7 +151,7 @@ Selected Adapter:
 
 Output Current = 1 A
 
-Power Rating:
+Power Rating
 
 P = V × I
 
@@ -164,7 +167,7 @@ P = 12 W
 |------------|-----------------------|
 | Motor | 12V DC Geared Motor |
 | Speed | 10 RPM |
-| Rated Torque | 2 kg-cm |
+| Rated Torque | 7 kg-cm |
 | Adapter | 12V DC, 1A |
 | Output Power | 12W |
 
@@ -172,6 +175,8 @@ P = 12 W
 
 ## Conclusion
 
-The total moving mass of the mechanism, including the transported box, is approximately 0.35 kg. Considering the frictional force between the wooden guide rails and the box, the required driving torque is calculated to be 0.866 kg-cm after applying a factor of safety of 1.5.
+Only the moving components of the mechanism were considered for motor sizing calculations. The stationary recycled foam sheet frame was excluded from the calculations. The total moving mass including the foam sheet box was calculated as 0.32 kg.
 
-A 12V DC geared motor capable of delivering 2 kg-cm torque at 10 RPM is therefore selected for the Box Transfer Mechanism. A 12V, 1A DC adapter is sufficient to power the motor safely and reliably during operation.
+The required torque after applying a factor of safety of 1.5 was found to be approximately 0.79 kg-cm. According to the MSBS motor specification table, a 10 RPM DC geared motor provides 7 kg-cm torque, which is significantly greater than the required torque.
+
+Therefore, a 12V DC geared motor operating at 10 RPM along with a 12V, 1A DC adapter was selected for the Box Transfer Mechanism.
