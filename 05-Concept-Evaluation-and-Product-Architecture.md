@@ -91,8 +91,7 @@ The DC geared motor provides rotational motion to the crank. The crank drives th
 ## 5.4 FUNCTION CLUSTERING
 
 ### Function Clustering Diagram
-<img width="1133" height="463" alt="ChatGPT Image Jun 10, 2026, 12_36_06 PM" src="https://github.com/user-attachments/assets/b3e92f0e-7541-4e46-9a8b-6a36b234a57b" />
-
+<img width="956" height="505" alt="Screenshot 2026-06-10 140052" src="https://github.com/user-attachments/assets/0e009e5b-9ebf-4deb-981a-bf3b1e70d4aa" />
 
 ---
 
