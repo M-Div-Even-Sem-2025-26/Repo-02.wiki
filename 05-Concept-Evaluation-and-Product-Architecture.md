@@ -1,3 +1,5 @@
+# 5. Concept Evaluation and Product Architecture
+
 ## PUGH CHART
 
 | Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
@@ -78,12 +80,11 @@
 
 The system consists of the following major subsystems:
 
-1. Power Input System
-2. Motion Generation System
-3. Motion Transmission System
-4. Box Transfer System
+1. Power and Control System
+2. Actuation System
+3. Box Handling and Transfer System
 
-The motor provides rotational motion to the driving mechanism. This motion is transmitted through the linkage arrangement, resulting in controlled movement of the transporting platform for box transfer.
+The motor provides rotational motion to the crank mechanism. The motion is transmitted through the linkage system, which drives the transporting link to move the box from one location to another.
 
 ---
 
@@ -99,56 +100,44 @@ The motor provides rotational motion to the driving mechanism. This motion is tr
 
 | SL. No. | Subsystem |
 |----------|-----------|
-| 1 | Power Input System |
-| 2 | Motion Generation System |
-| 3 | Motion Transmission System |
-| 4 | Box Transfer System |
+| 1 | Power and Control System |
+| 2 | Actuation System |
+| 3 | Box Handling and Transfer System |
 
 ---
 
 ## 5.6 INTERACTION BETWEEN SUBSYSTEMS
 
-### 5.6.1 Power Input System
+### Subsystem 1 – Power and Control System
 
-| Power Input System | Motion Generation System | Motion Transmission System | Box Transfer System |
-|-------------------|--------------------------|---------------------------|--------------------|
-| Spatial | ✅ |  |  |
-| Data |  |  |  |
-| Material |  |  |  |
-
----
-
-### 5.6.2 Motion Generation System
-
-| Motion Generation System | Power Input System | Motion Transmission System |
-|--------------------------|-------------------|----------------------------|
+|  | Subsystem 2 | Subsystem 3 |
+|---|---|---|
 | Spatial | ✅ | ✅ |
-| Data |  |  |
-| Material |  |  |
+| Data | ✅ | ✅ |
+| Material | ⬜ | ⬜ |
 
 ---
 
-### 5.6.3 Motion Transmission System
+### Subsystem 2 – Actuation System
 
-| Motion Transmission System | Motion Generation System | Box Transfer System |
-|---------------------------|-------------------------|--------------------|
-| Spatial | ✅ | ✅ |
-| Data |  |  |
-| Material |  | ✅ |
+|  | Subsystem 1 | Subsystem 3 |
+|---|---|---|
+| Spatial | ✅ | ⬜ |
+| Data | ✅ | ✅ |
+| Material | ⬜ | ✅ |
 
 ---
 
-### 5.6.4 Box Transfer System
+### Subsystem 3 – Box Handling and Transfer System
 
-| Box Transfer System | Motion Transmission System |
-|--------------------|---------------------------|
-| Spatial | ✅ |
-| Data |  |
-| Material | ✅ |
+|  | Subsystem 1 | Subsystem 2 |
+|---|---|---|
+| Spatial | ✅ | ⬜ |
+| Data | ✅ | ✅ |
+| Material | ⬜ | ✅ |
 
 ---
 
 ## Conclusion
 
-The selected design achieved the highest score during concept evaluation and satisfies the requirements of safety, ease of use, reliability, and efficient box transfer while maintaining a compact and practical design.
-
+The selected design achieved the highest score during concept evaluation and satisfies the requirements of safety, ease of use, reliability, low cost, and efficient box transfer while maintaining a compact and practical design.
